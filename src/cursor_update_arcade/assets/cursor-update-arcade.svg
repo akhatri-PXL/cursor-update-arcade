@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#2b2f55"/>
+      <stop offset="58%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#070912"/>
+    </radialGradient>
+    <linearGradient id="bolt" x1="68" y1="30" x2="190" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#faff6b"/>
+      <stop offset="45%" stop-color="#38d9ff"/>
+      <stop offset="100%" stop-color="#ff4fd8"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="28" y1="42" x2="228" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38d9ff"/>
+      <stop offset="48%" stop-color="#c8ff4d"/>
+      <stop offset="100%" stop-color="#ff4fd8"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.22 0 0 0 0 0.85 0 0 0 0 1 0 0 0 0.9 0"/>
+      <feBlend in="SourceGraphic" mode="screen"/>
+    </filter>
+    <filter id="pinkGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 1 0 0 0 0 0.31 0 0 0 0 0.85 0 0 0 0.85 0"/>
+      <feBlend in="SourceGraphic" mode="screen"/>
+    </filter>
+    <clipPath id="round">
+      <rect x="18" y="18" width="220" height="220" rx="52"/>
+    </clipPath>
+  </defs>
+
+  <rect x="18" y="18" width="220" height="220" rx="52" fill="url(#bg)"/>
+  <g clip-path="url(#round)">
+    <circle cx="54" cy="54" r="82" fill="#38d9ff" opacity="0.14"/>
+    <circle cx="210" cy="208" r="96" fill="#ff4fd8" opacity="0.16"/>
+    <path d="M-16 188 C44 124 70 216 130 156 C184 102 220 122 284 56" fill="none" stroke="#38d9ff" stroke-width="6" opacity="0.22"/>
+    <path d="M-8 66 C54 102 88 42 142 84 C188 120 216 88 266 118" fill="none" stroke="#c8ff4d" stroke-width="5" opacity="0.18"/>
+  </g>
+
+  <ellipse cx="128" cy="132" rx="84" ry="42" fill="none" stroke="url(#orbit)" stroke-width="8" filter="url(#glow)" transform="rotate(-18 128 132)"/>
+  <ellipse cx="128" cy="132" rx="88" ry="40" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.5" transform="rotate(-18 128 132)"/>
+
+  <circle cx="54" cy="96" r="12" fill="#38d9ff" filter="url(#glow)"/>
+  <circle cx="205" cy="155" r="14" fill="#ff4fd8" filter="url(#pinkGlow)"/>
+  <circle cx="170" cy="60" r="8" fill="#c8ff4d" filter="url(#glow)"/>
+
+  <path d="M133 42 L70 137 H119 L101 214 L187 105 H137 L162 42 Z" fill="#080a12" opacity="0.45"/>
+  <path d="M128 36 L65 132 H116 L96 220 L191 99 H139 L165 36 Z" fill="url(#bolt)" filter="url(#glow)"/>
+  <path d="M128 36 L65 132 H116 L96 220 L191 99 H139 L165 36 Z" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.78"/>
+
+  <path d="M64 218 C94 234 164 236 198 216" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.18"/>
+  <rect x="18" y="18" width="220" height="220" rx="52" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.14"/>
+</svg>

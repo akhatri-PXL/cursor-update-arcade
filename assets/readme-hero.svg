@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1280" height="520" viewBox="0 0 1280 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="35%" cy="35%" r="85%">
+      <stop offset="0%" stop-color="#27305a"/>
+      <stop offset="50%" stop-color="#101827"/>
+      <stop offset="100%" stop-color="#070912"/>
+    </radialGradient>
+    <linearGradient id="neon" x1="120" y1="90" x2="1160" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38d9ff"/>
+      <stop offset="45%" stop-color="#c8ff4d"/>
+      <stop offset="100%" stop-color="#ff4fd8"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="900" y1="98" x2="1070" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#faff6b"/>
+      <stop offset="45%" stop-color="#38d9ff"/>
+      <stop offset="100%" stop-color="#ff4fd8"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feBlend in="SourceGraphic" in2="blur" mode="screen"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="520" rx="34" fill="url(#bg)"/>
+  <path d="M-40 400 C120 180 230 470 390 280 C560 80 720 440 900 230 C1030 80 1130 170 1320 70" fill="none" stroke="#38d9ff" stroke-width="7" opacity="0.22"/>
+  <path d="M-30 120 C160 300 280 10 460 160 C620 300 800 90 990 200 C1110 270 1190 220 1320 260" fill="none" stroke="#ff4fd8" stroke-width="6" opacity="0.2"/>
+  <path d="M0 455 C270 380 420 500 640 430 C840 365 980 455 1280 370" fill="none" stroke="#c8ff4d" stroke-width="5" opacity="0.17"/>
+
+  <g filter="url(#glow)">
+    <ellipse cx="990" cy="268" rx="160" ry="74" fill="none" stroke="url(#neon)" stroke-width="12" transform="rotate(-18 990 268)"/>
+    <circle cx="835" cy="214" r="20" fill="#38d9ff"/>
+    <circle cx="1148" cy="304" r="24" fill="#ff4fd8"/>
+    <circle cx="1082" cy="126" r="14" fill="#c8ff4d"/>
+    <path d="M1002 82 L885 265 H976 L940 438 L1105 217 H1014 L1064 82 Z" fill="url(#bolt)" stroke="#ffffff" stroke-width="5"/>
+  </g>
+
+  <text x="96" y="168" fill="#f4f7fb" font-family="Inter, Segoe UI, sans-serif" font-size="66" font-weight="800">
+    Cursor Update Arcade
+  </text>
+  <text x="100" y="230" fill="#38d9ff" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="700">
+    Because typing the same APT command every other day deserved lore.
+  </text>
+  <text x="100" y="314" fill="#dbe7ff" font-family="JetBrains Mono, monospace" font-size="24">
+    pkexec apt-get install --only-upgrade cursor
+  </text>
+  <rect x="96" y="356" width="446" height="54" rx="14" fill="#171a25" opacity="0.9"/>
+  <text x="122" y="391" fill="#c8ff4d" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">
+    one package, maximum unnecessary drama
+  </text>
+</svg>

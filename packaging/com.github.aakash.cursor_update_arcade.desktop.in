@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Cursor Update Arcade
+Comment=Turn Cursor APT updates into a tiny neon event
+Exec=@EXEC@
+Icon=com.github.aakash.cursor_update_arcade
+Terminal=false
+Type=Application
+Categories=Utility;
+Keywords=cursor;update;upgrade;apt;arcade;
+StartupNotify=false
+StartupWMClass=com.github.aakash.cursor_update_arcade

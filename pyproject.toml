@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cursor-update-arcade"
+version = "0.2.0"
+description = "A wildly over-engineered neon updater for the Cursor Linux APT package. Now with achievements."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+  { name = "Aakash" }
+]
+keywords = ["cursor", "linux", "apt", "gtk", "desktop-launcher", "over-engineered"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: X11 Applications :: GTK",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: Desktop Environment",
+  "Topic :: System :: Software Distribution",
+]
+
+[project.scripts]
+cursor-update-arcade = "cursor_update_arcade.entry:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cursor_update_arcade = ["assets/*.svg"]
